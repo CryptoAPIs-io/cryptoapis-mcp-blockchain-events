@@ -4,7 +4,7 @@ import { RequestMetadataSchema, ConfirmationSchema } from "@cryptoapis-io/mcp-sh
 /**
  * The 8 event types the API actually supports, each its own dedicated
  * create-subscription endpoint (/blockchain-events/{blockchain}/{network}/{slug}).
- * There is no generic "create any event type" endpoint (BL-0199).
+ * There is no generic "create any event type" endpoint.
  */
 export const BlockchainEventType = z.enum([
     "address-coins-transactions-unconfirmed",

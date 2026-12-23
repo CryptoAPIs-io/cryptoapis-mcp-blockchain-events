@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-blockchain-events
 
+## 0.6.1
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.6.0
 
 ### Minor Changes
@@ -36,7 +45,7 @@
 
 ### Minor Changes
 
-- 74154b1: Fix `blockchain_events_create`: it was calling `POST /blockchain-events/subscriptions`, which does not exist — every call failed live with `uri_not_found` regardless of input (BL-0199).
+- 74154b1: Fix `blockchain_events_create`: it was calling `POST /blockchain-events/subscriptions`, which does not exist — every call failed live with `uri_not_found` regardless of input.
 
   The real API has 8 dedicated per-event-type endpoints (`/blockchain-events/{blockchain}/{network}/{event-slug}`), each with its own blockchain/network support and request body shape. Rewrote the tool to:
 
